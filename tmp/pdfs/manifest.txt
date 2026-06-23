@@ -1,0 +1,11 @@
+01	 15	01_규정_운영\경진대회_사전워크숍.pdf	tmp\pdfs\contact_sheets\01__contact.png
+02	 15	01_규정_운영\제4회 성균관대학교 AI자율주행경진대회(SW부문) 규정집_ver2.0.pdf	tmp\pdfs\contact_sheets\02_4____AI_SW____ver2_0_contact.png
+03	 43	01_규정_운영\제4회_성균관대학교_AI자율주행경진대회_SW부문_룰미팅_ver2.1.pdf	tmp\pdfs\contact_sheets\03_4____AI__SW____ver2_1_contact.png
+04	 62	02_강의자료_환경_센서\성균관대AI자율주행경진대회(SW)_강의자료_개발환경.pdf	tmp\pdfs\contact_sheets\04_AI_SW_contact.png
+05	 48	02_강의자료_환경_센서\성균관대AI자율주행경진대회(SW)_강의자료_라이다.pdf	tmp\pdfs\contact_sheets\05_AI_SW_contact.png
+06	 98	02_강의자료_환경_센서\성균관대AI자율주행경진대회(SW)_강의자료_아두이노.pdf	tmp\pdfs\contact_sheets\06_AI_SW_contact.png
+07	 33	02_강의자료_환경_센서\성균관대AI자율주행경진대회(SW)_강의자료_카메라.pdf	tmp\pdfs\contact_sheets\07_AI_SW_contact.png
+08	 14	03_하드웨어_안전_디버깅\배터리 및 SMPS 안전교육.pdf	tmp\pdfs\contact_sheets\08_SMPS_contact.png
+09	  6	03_하드웨어_안전_디버깅\부품 고장 디버깅 방법.pdf	tmp\pdfs\contact_sheets\09__contact.png
+10	  9	03_하드웨어_안전_디버깅\하드웨어 연결 추가 설명.pdf	tmp\pdfs\contact_sheets\10__contact.png
+11	 13	03_하드웨어_안전_디버깅\하드웨어 연결 추가 자료_2.pdf	tmp\pdfs\contact_sheets\11_2_contact.png

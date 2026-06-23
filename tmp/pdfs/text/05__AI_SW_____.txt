@@ -1,0 +1,510 @@
+
+
+--- PAGE 1 ---
+성균관대A I
+자율주행경진대회
+Automation Lab.
+Subject : LiDAR
+
+
+--- PAGE 2 ---
+Automation Lab.
+목차
+◼INTRODUCTION
+◼ EXERCISE
+2
+
+
+--- PAGE 3 ---
+Automation Lab.
+Introduction
+◼LiDAR(Light Detection And Ranging)
+3
+LiDAR 센서 예시
+Data
+Acquisition
+&
+Computer
+Data
+Power
+LASER
+Receiver
+Lens
+송신부
+수신부
+처리부
+송신부
+수신부
+RPLIDAR-A1
+
+
+--- PAGE 4 ---
+Automation Lab.
+Introduction
+4
+◼Distance Measurement
+⚫Time-Of-Flight(TOF)
+LiDAR
+t1
+t
+
+
+--- PAGE 5 ---
+Automation Lab.
+Introduction
+◼RPLIDAR-A1(LiDAR)
+5
+- 제품 사양
+· 거리 범위 : 0.15m ~ 6m
+· 각도범위 : 0 ~ 360 degree
+  · 각도 해상도 : 0.45 ~ 0.9 degree
+
+
+--- PAGE 6 ---
+Automation Lab.
+Introduction
+◼LiDAR Operating 
+6
+360도 회전
+
+
+--- PAGE 7 ---
+Automation Lab.
+7
+Introduction
+◼LiDAR Operating 
+
+
+--- PAGE 8 ---
+Automation Lab.
+8
+Introduction
+◼LiDAR Operating
+⚫측정 각도
+
+
+--- PAGE 9 ---
+Automation Lab.
+목차
+◼INTRODUCTION
+◼ EXERCISE
+9
+
+
+--- PAGE 10 ---
+Automation Lab.
+Exercise 1
+◼LiDAR 응용프로그램 연동하기
+⚫Step 1 : Hardware 연결
+→ LiDAR의 전원 USB 케이블을 허브 또는 PC에 연결
+10
+
+
+--- PAGE 11 ---
+Automation Lab.
+◼LiDAR 응용프로그램 연동하기
+⚫Step 2 : 프로그램 실행 및 연결
+Exercise 1
+11
+Port 설정
+장치 관리자 – 포트(COM & LPT)
+CP210x USB Port 번호 확인
+통신 속도
+
+
+--- PAGE 12 ---
+Automation Lab.
+Exercise 1
+12
+◼LiDAR 응용프로그램 연동하기
+⚫Step 3 : 프로그램 실행
+
+
+--- PAGE 13 ---
+Automation Lab.
+Exercise 1
+13
+◼LiDAR 응용프로그램 연동하기
+⚫Step 3 : 프로그램 실행
+클릭 시, 라이다 동작
+초기 화면
+0도
+90도
+270도
+180도
+거리
+
+
+--- PAGE 14 ---
+Automation Lab.
+Exercise 1
+14
+◼LiDAR 응용프로그램 연동하기
+⚫Step 3 : 프로그램 실행
+라이더 동작 시, 
+다음과 같이 물체 감지
+
+
+--- PAGE 15 ---
+Automation Lab.
+Exercise 1
+15
+◼LiDAR 응용프로그램 연동하기
+⚫Step 3 : 프로그램 실행
+LiDAR 감지 정보 저장
+0도 ~ 365도에 따른 거리 정보 확인 가능
+Dump data
+
+
+--- PAGE 16 ---
+Automation Lab.
+Exercise 1
+16
+◼LiDAR 응용프로그램 연동하기
+⚫결과 영상
+
+
+--- PAGE 17 ---
+Automation Lab.
+Exercise 2
+17
+◼LiDAR 기본 함수 사용
+
+
+--- PAGE 18 ---
+Automation Lab.
+Exercise 2
+18
+◼LiDAR 기본 함수 사용
+LiDAR 초기화
+
+
+--- PAGE 19 ---
+Automation Lab.
+Exercise 2
+19
+◼LiDAR 기본 함수 사용
+LiDAR 상태 확인
+
+
+--- PAGE 20 ---
+Automation Lab.
+Exercise 2
+LiDAR 종료
+◼LiDAR 기본 함수 사용
+
+
+--- PAGE 21 ---
+Automation Lab.
+◼LiDAR 기본 함수 사용
+21
+2) 특정 Angle 범위내 데이터만 출력
+3) 특정 Distance 범위내 데이터만 출력
+4) 특정 Angle과 Distance 범위내 데이터만 출력
+Exercise 2
+6) LiDAR 종료
+5) LiDAR Motor의 RPM 변경 및 확인
+7) LiDAR 초기화
+8) LiDAR 상태 확인
+1) LiDAR 데이터 읽기
+
+
+--- PAGE 22 ---
+Automation Lab.
+◼LiDAR 기본 함수 사용
+22
+1) 특정 Angle 범위내 데이터만 출력
+Exercise 2
+- Scan 
+· scanning() 함수를 통해 얻은 결과 데이터들
+- minAngle
+· 검색할 각도의 최소 값(0 이상)
+- maxAngle
+· 검색할 각도의 최대 값(360 이하)
+minAngle
+maxAngle
+- Return: List 형태의 검색 결과
+· 입력 받은 데이터 중, 설정한 조건에 만족하는 데이터만 출력 
+
+
+--- PAGE 23 ---
+Automation Lab.
+23
+2) 특정 Distance 범위내 데이터만 출력
+Exercise 2
+- Scan 
+scanning() 함수를 통해 얻은 결과 데이터들
+- minDist
+· 검색할 거리의 최소 값(150 이상)
+- maxDist
+· 검색할 거리의 최대 값(600 이하)
+minDist
+MaxDist
+◼LiDAR 기본 함수 사용
+- Return: List 형태의 검색 결과
+· 입력 받은 데이터 중, 설정한 조건에 만족하는 데이터만 출력 
+
+
+--- PAGE 24 ---
+Automation Lab.
+24
+3) 특정 Angle과 Distance 범위내 데이터만 출력
+Exercise 2
+- Scan 
+· scanning() 함수를 통해 얻은 결과 데이터들
+- minAngle
+· 검색할 각도의 최소 값(0 이상)
+- maxAngle
+· 검색할 각도의 최대 값(360 이하)
+- minDist
+· 검색할 거리의 최소 값(150 이상)
+- maxDist
+· 검색할 거리의 최대 값(600 이하)
+minDist
+MaxDist
+minAngle
+maxAngle
+◼LiDAR 기본 함수 사용
+- Return: List 형태의 검색 결과
+· 입력 받은 데이터 중, 설정한 조건에 만족하는 데이터만 출력 
+
+
+--- PAGE 25 ---
+Automation Lab.
+25
+Exercise 2
+4) LiDAR Motor의 RPM 변경 및 확인
+- rpm
+· 라이다 모터의 회전 속도
+· 최소값 0, 최대값 1023
+· Default : 660
+- Return: 없음
+◼LiDAR 기본 함수 사용
+- Return: rpm(Int)
+· 현재 설정된 rpm 값을 반환
+
+
+--- PAGE 26 ---
+Automation Lab.
+26
+Exercise 2
+5) LiDAR 종료
+- 함수 실행 시, LiDAR 동작 종료 후, 연결 해제
+- Return: 없음
+◼LiDAR 기본 함수 사용
+
+
+--- PAGE 27 ---
+Automation Lab.
+27
+◼LiDAR 기본 함수 사용
+⚫2-1 : 180도 ~ 210도 내의 LiDAR 정보만 출력
+Exercise 2-1
+
+
+--- PAGE 28 ---
+Automation Lab.
+28
+Exercise 2-1
+
+
+--- PAGE 29 ---
+Automation Lab.
+29
+◼LiDAR 기본 함수 사용
+⚫2-2 : 150mm ~ 300mm 내의 LiDAR 정보만 출력
+Exercise 2-2
+
+
+--- PAGE 30 ---
+Automation Lab.
+30
+Exercise 2-2
+
+
+--- PAGE 31 ---
+Automation Lab.
+31
+◼LiDAR 기본 함수 사용
+⚫2-3 : 330도 ~ 350도 내의 LiDAR 정보 중에 200mm~ 250mm 내에 포
+함된 정보만 출력
+Exercise 2-3
+
+
+--- PAGE 32 ---
+Automation Lab.
+32
+Exercise 2-3
+
+
+--- PAGE 33 ---
+Automation Lab.
+33
+◼LiDAR 기본 함수 사용
+⚫2-4 : 처음 시작은 660prm으로 LiDAR를 동작 시키고, 30번 동작 후에는 
+모터의 RPM을 1000rpm으로 변경
+Exercise 2-4
+
+
+--- PAGE 34 ---
+Automation Lab.
+34
+Exercise 2-4
+
+
+--- PAGE 35 ---
+Automation Lab.
+35
+◼LiDAR 기본 함수 사용
+⚫2-5 : 50번 LiDAR Scanning 작업 후, LiDAR 종료
+Exercise 2-5
+
+
+--- PAGE 36 ---
+Automation Lab.
+36
+Exercise 2-5
+
+
+--- PAGE 37 ---
+Automation Lab.
+◼LiDAR 물체 감지 후 동작
+⚫특정 각도 및 거리에서 물체가 감지되지 않은 경우 ‘Go’를 출력하고 
+물체가 감지되면 ‘Stop’을 출력하고 LiDAR 정지
+각도(330도~350도), 거리(200 ~ 250mm)
+Exercise 3
+37
+장
+애
+물
+330도
+350도
+Go 출력
+Go 출력
+Stop 출력 -> LiDAR 종료
+장
+애
+물
+장
+애
+물
+200mm
+250mm
+330도
+350도
+200mm
+250mm
+330도
+350도
+200mm
+250mm
+
+
+--- PAGE 38 ---
+Automation Lab.
+Exercise 3
+38
+
+
+--- PAGE 39 ---
+Thank You!
+Automation Lab.
+
+
+--- PAGE 40 ---
+Automation Lab.
+Exercise 4
+40
+◼LiDAR 물체 각도 구하기
+⚫Step 1 : 프로그램 실행
+
+
+--- PAGE 41 ---
+Automation Lab.
+Exercise 5
+41
+◼LiDAR에서 물체 감지되면 시리얼로 명령 전달
+⚫Step 1 : 프로그램 실행
+
+
+--- PAGE 42 ---
+Automation Lab.
+Exercise 6
+42
+◼LiDAR에서 물체 감지되면 시리얼로 명령 전달
+⚫Step 1 : 프로그램 실행
+
+
+--- PAGE 43 ---
+Automation Lab.
+Exercise 7
+43
+◼#1 LiDAR에서 특정한 거리 데이터 중에서 60-150도 
+사이에 있는 정보들 중에서 가장 가까운 위치의 값을 
+반환하는함수 구현
+◼#2 가장 먼 거리의 값을 반환하는 함수 구현
+60
+도
+150
+도
+
+
+--- PAGE 44 ---
+Automation Lab.
+Exercise 8
+◼물체추적 감시 시스템
+1.
+라이다의위치를앞뒤로움직일때, (310~360도) 에있는물체를감지하여현재라이다
+가앞쪽또는뒤로이동중인상태를표시한다.
+2.
+라이다가 앞으로 이동할 경우 → "Front" 출력
+3.
+라이다가 뒤로 이동할 경우 →"Rear" 출력
+4.
+라이다가 움직이지 않을 경우→"Mid" 출력
+   (1mm 이내의 변화는 움직이지 않는 것으로 간주함)
+44
+
+
+--- PAGE 45 ---
+Automation Lab.
+Exercise 9
+◼검색 범위
+1.
+GetAngleRange 함수를 변경하여 초록색 범위와 같이 330~360도, 0~30도 내의 물체를 
+감지하는 함수를 구현하시오.
+45
+330도
+30도
+
+
+--- PAGE 46 ---
+Automation Lab.
+46
+USB 포트는 단독으로 연결
+
+
+--- PAGE 47 ---
+Automation Lab.
+Introduction
+◼LiDAR Main Spec
+⚫FOV(Field of View)
+수신기의 측정 가능 각도
+⚫공간분해능(Spatial Resolution)
+측정되는 각도 단위
+⚫거리
+LiDAR가 측정할 수 있는 거리 값
+48
+Horizontal FOV
+Vertical FOV
+Maximum
+Range
+Minimum
+Range
+
+
+--- PAGE 48 ---
+Automation Lab.
+Exercise 9
+◼라이다 스캔값 극좌표 형식으로 변환해서 그리기 
+49

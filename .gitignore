@@ -11,6 +11,8 @@
 !/03_하드웨어_안전_디버깅/**
 !/competition_code/
 !/competition_code/**
+!/tmp/
+!/tmp/**
 !/교육코드/
 !/교육코드/**
 !/설치파일/
@@ -18,11 +20,6 @@
 
 .DS_Store
 **/.DS_Store
-**/__pycache__/
-*.py[cod]
-*.pyo
-
 .codex_init/
-.venv/
 venv/
 env/

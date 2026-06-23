@@ -1,0 +1,79 @@
+[
+  {
+    "index": 1,
+    "pdf": "01_규정_운영\\경진대회_사전워크숍.pdf",
+    "pages": 15,
+    "page_dir": "tmp\\pdfs\\pages\\01_",
+    "contact_sheet": "tmp\\pdfs\\contact_sheets\\01__contact.png"
+  },
+  {
+    "index": 2,
+    "pdf": "01_규정_운영\\제4회 성균관대학교 AI자율주행경진대회(SW부문) 규정집_ver2.0.pdf",
+    "pages": 15,
+    "page_dir": "tmp\\pdfs\\pages\\02_4____AI_SW____ver2_0",
+    "contact_sheet": "tmp\\pdfs\\contact_sheets\\02_4____AI_SW____ver2_0_contact.png"
+  },
+  {
+    "index": 3,
+    "pdf": "01_규정_운영\\제4회_성균관대학교_AI자율주행경진대회_SW부문_룰미팅_ver2.1.pdf",
+    "pages": 43,
+    "page_dir": "tmp\\pdfs\\pages\\03_4____AI__SW____ver2_1",
+    "contact_sheet": "tmp\\pdfs\\contact_sheets\\03_4____AI__SW____ver2_1_contact.png"
+  },
+  {
+    "index": 4,
+    "pdf": "02_강의자료_환경_센서\\성균관대AI자율주행경진대회(SW)_강의자료_개발환경.pdf",
+    "pages": 62,
+    "page_dir": "tmp\\pdfs\\pages\\04_AI_SW",
+    "contact_sheet": "tmp\\pdfs\\contact_sheets\\04_AI_SW_contact.png"
+  },
+  {
+    "index": 5,
+    "pdf": "02_강의자료_환경_센서\\성균관대AI자율주행경진대회(SW)_강의자료_라이다.pdf",
+    "pages": 48,
+    "page_dir": "tmp\\pdfs\\pages\\05_AI_SW",
+    "contact_sheet": "tmp\\pdfs\\contact_sheets\\05_AI_SW_contact.png"
+  },
+  {
+    "index": 6,
+    "pdf": "02_강의자료_환경_센서\\성균관대AI자율주행경진대회(SW)_강의자료_아두이노.pdf",
+    "pages": 98,
+    "page_dir": "tmp\\pdfs\\pages\\06_AI_SW",
+    "contact_sheet": "tmp\\pdfs\\contact_sheets\\06_AI_SW_contact.png"
+  },
+  {
+    "index": 7,
+    "pdf": "02_강의자료_환경_센서\\성균관대AI자율주행경진대회(SW)_강의자료_카메라.pdf",
+    "pages": 33,
+    "page_dir": "tmp\\pdfs\\pages\\07_AI_SW",
+    "contact_sheet": "tmp\\pdfs\\contact_sheets\\07_AI_SW_contact.png"
+  },
+  {
+    "index": 8,
+    "pdf": "03_하드웨어_안전_디버깅\\배터리 및 SMPS 안전교육.pdf",
+    "pages": 14,
+    "page_dir": "tmp\\pdfs\\pages\\08_SMPS",
+    "contact_sheet": "tmp\\pdfs\\contact_sheets\\08_SMPS_contact.png"
+  },
+  {
+    "index": 9,
+    "pdf": "03_하드웨어_안전_디버깅\\부품 고장 디버깅 방법.pdf",
+    "pages": 6,
+    "page_dir": "tmp\\pdfs\\pages\\09_",
+    "contact_sheet": "tmp\\pdfs\\contact_sheets\\09__contact.png"
+  },
+  {
+    "index": 10,
+    "pdf": "03_하드웨어_안전_디버깅\\하드웨어 연결 추가 설명.pdf",
+    "pages": 9,
+    "page_dir": "tmp\\pdfs\\pages\\10_",
+    "contact_sheet": "tmp\\pdfs\\contact_sheets\\10__contact.png"
+  },
+  {
+    "index": 11,
+    "pdf": "03_하드웨어_안전_디버깅\\하드웨어 연결 추가 자료_2.pdf",
+    "pages": 13,
+    "page_dir": "tmp\\pdfs\\pages\\11_2",
+    "contact_sheet": "tmp\\pdfs\\contact_sheets\\11_2_contact.png"
+  }
+]

@@ -2,6 +2,54 @@
 
 이 폴더는 제4회 성균관대학교 AI 자율주행 경진대회 SW 부문 준비 워크스페이스다. 새 Codex 세션은 이 파일을 먼저 읽고, 자세한 전체 문맥은 `CODEX_CONTEXT.md`를 이어서 읽으면 된다.
 
+## 2026-06-23 Latest Do-Not-Forget Notes
+
+- 현재 작업 루트는 Windows의 `C:\Users\user\Desktop\autonomousdriving-work\autonomousdriving`이다.
+- 실제 실행 코드는 `competition_code/` 아래에 있다. 예전 교육 코드/문서 설명과 헷갈리지 말 것.
+- 공식 기준 Python은 3.9.13이며, 현재 권장 가상환경은 `competition_code/.venv39`이다.
+- `competition_code/.venv39`에서 `opencv-python`, `numpy`, `pyserial`, `rplidar-roboticia`, `pymupdf`, `pillow`, `pypdf`가 설치되어 있다.
+- 검증 완료:
+  - `.\.venv39\Scripts\python.exe -m unittest discover -s tests`: 8 tests OK.
+  - `.\.venv39\Scripts\python.exe run_autodrive.py --dry-run --no-start-wait --duration 1 --no-lidar`: OK.
+  - Arduino Mega 2560 firmware compile/upload: OK.
+- 설치 완료:
+  - Python 3.9.13.
+  - PyCharm Community Edition 2025.2.6.1.
+  - Arduino IDE 2.3.8.
+  - Arduino CLI 1.5.1.
+  - Arduino AVR Boards `arduino:avr@1.8.8`.
+- 현재 하드웨어 인식:
+  - Arduino Mega 2560: `COM3`.
+  - Arduino firmware uploaded, serial response verified: `READY AUTODRIVE`, `PONG`, `OK STOP`.
+  - Logitech C920 camera: OpenCV camera index `1`.
+  - Integrated camera: OpenCV camera index `0`.
+  - Silicon Labs CP210x driver is installed. LiDAR actual COM port still needs confirmation after plugging in LiDAR.
+- Local runtime config:
+  - `competition_code/config.local.json` exists and is ignored by git.
+  - Current values: Arduino `COM3`, LiDAR placeholder `COM4`, camera index `1`.
+- Git ignore was updated to ignore `.venv*/` and `competition_code/config.local.json`.
+
+## PDF Re-Review Findings To Keep In Mind
+
+- PDF review was re-run on 2026-06-23. All 11 PDFs, 356 pages rendered under `tmp/pdfs/`.
+- Contact sheets are under `tmp/pdfs/contact_sheets/`; manifest is `tmp/pdfs/manifest.txt`.
+- Important gaps between documents and current code:
+  - LiDAR sector calibration is not guaranteed. Current code assumes front sector `(335, 25)`, left `(260, 335)`, right `(25, 100)`. Put an object physically in front of the car and confirm the actual angle before real obstacle runs.
+  - Obstacle mission timing is based on passing lap timers from M1 to M3. The code controls driving but does not judge lap-timer success or timing.
+  - Signal-light mission can be run after obstacle mission, and standalone signal-light handling has a 1 minute 30 second time penalty condition in the rule meeting material. The code does not track mission scoring/time penalties.
+  - Parking mission requires reverse perpendicular parking between two parked cars, staying stopped for 3-5 seconds, then exiting so at least one front wheel crosses the opposite OUT line. Current parking code is only a timed open-loop sequence.
+  - Before powering motors, verify SMPS output is 12.0 V, motor-driver LEDs are on for all 3 drivers, steering motor wire colors/direction are correct, and the steering potentiometer/gear fixture is fixed.
+  - Camera thresholds are not final. Tune C920 HSV/ROI values on the real track with `--show`.
+  - Some config keys are currently unused or only partially reflected: `reverse_speed`, `clear_distance_mm`, `crosswalk_stop_hold_s`, `parking.hold_s`.
+
+## Encoding Note
+
+- `agent.md` and `CODEX_CONTEXT.md` are valid UTF-8. The earlier broken Korean rendering was caused by PowerShell/Codex tool output encoding, not by file corruption.
+- If Korean looks broken in terminal output, verify with Python using UTF-8:
+  - `$env:PYTHONIOENCODING='utf-8'`
+  - `.\competition_code\.venv39\Scripts\python.exe -c "from pathlib import Path; print(Path('agent.md').read_text(encoding='utf-8')[:200])"`
+- Do not "fix" these files by re-encoding from mojibake unless byte-level verification shows actual corruption.
+
 ## Current Root
 
 경로: `/Users/psh/Desktop/활동/2_진행중/AI 자율주행 경진대회`

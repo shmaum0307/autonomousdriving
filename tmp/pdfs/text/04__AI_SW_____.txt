@@ -1,0 +1,587 @@
+
+
+--- PAGE 1 ---
+성균관대A I
+자율주행경진대회
+Automation Lab.
+Subject:
+개발환경구축
+
+
+--- PAGE 2 ---
+Automation Lab.
+PC
+◼PC 하드웨어 환경
+2
+운영체제: Window10
+아키텍쳐: x86, x64
+
+
+--- PAGE 3 ---
+Automation Lab.
+PC
+◼PC 하드웨어 사양 확인
+3
+클릭
+
+
+--- PAGE 4 ---
+Automation Lab.
+PC
+◼PC 하드웨어 사양 확인
+4
+클릭
+
+
+--- PAGE 5 ---
+Automation Lab.
+PC
+◼PC 하드웨어 사양 확인
+5
+클릭
+
+
+--- PAGE 6 ---
+Automation Lab.
+LiDAR
+◼라이다(LiDAR)
+6
+
+
+--- PAGE 7 ---
+Automation Lab.
+LiDAR
+◼라이다 장치 인식 확인
+7
+클릭
+
+
+--- PAGE 8 ---
+Automation Lab.
+LiDAR
+◼라이다 장치 인식 확인
+8
+기타장치 CP2102 USB 인식 확인
+인식 안될 시, 라이다 USB 포트 연결 확인
+
+
+--- PAGE 9 ---
+Automation Lab.
+LiDAR
+◼라이다 드라이버 설치
+9
+다운로드 페이지: 
+https://www.slamtec.com/ko/support#rplidar-a-series
+클릭
+경로: SDK and Firmware - RPLIDAR SDK - Download
+
+
+--- PAGE 10 ---
+Automation Lab.
+LiDAR
+◼라이다 드라이버 설치
+10
+클릭
+클릭
+
+
+--- PAGE 11 ---
+Automation Lab.
+LiDAR
+◼라이다 드라이버 설치
+11
+클릭
+클릭
+
+
+--- PAGE 12 ---
+Automation Lab.
+LiDAR
+◼라이다 드라이버 설치
+12
+클릭
+클릭
+
+
+--- PAGE 13 ---
+Automation Lab.
+LiDAR
+◼라이다 드라이버 설치
+13
+PC 사양에 맞는 프로그램 실행
+
+
+--- PAGE 14 ---
+Automation Lab.
+LiDAR
+◼라이다 드라이버 설치
+14
+클릭
+동의함 체크 후 다음
+
+
+--- PAGE 15 ---
+Automation Lab.
+LiDAR
+◼라이다 드라이버 설치
+15
+클릭
+
+
+--- PAGE 16 ---
+Automation Lab.
+LiDAR
+◼라이다 장치 인식 확인
+16
+장치관리자 – 포트(COM & LPT)
+CP2102 USB 인식 확인
+
+
+--- PAGE 17 ---
+Automation Lab.
+Arduino IDE
+◼Arduino IDE 설치
+17
+Arduino IDE 2.3.6
+버전 확인
+다운로드 페이지:
+https://www.arduino.cc/en/software/
+Windows Win 10 or newer
+클릭 후 다운로드
+
+
+--- PAGE 18 ---
+Automation Lab.
+Arduino IDE
+◼Arduino IDE 설치
+18
+클릭
+
+
+--- PAGE 19 ---
+Automation Lab.
+◼Arduino IDE 설치
+19
+클릭
+클릭
+Arduino IDE
+
+
+--- PAGE 20 ---
+Automation Lab.
+Arduino IDE
+◼Arduino IDE 설치
+20
+전부 체크
+클릭
+클릭
+
+
+--- PAGE 21 ---
+Automation Lab.
+Arduino IDE
+◼Arduino IDE 설치
+21
+장치 소프트웨어 설치 알림 뜰 시, 모두 설치
+클릭
+클릭
+
+
+--- PAGE 22 ---
+Automation Lab.
+Arduino IDE
+◼Arduino IDE 설치
+22
+장치 소프트웨어 설치 알림 뜰 시, 모두 설치
+클릭
+
+
+--- PAGE 23 ---
+Automation Lab.
+Arduino IDE
+◼Arduino IDE 설치
+23
+클릭
+
+
+--- PAGE 24 ---
+Automation Lab.
+Arduino IDE
+◼Arduino IDE 설치
+24
+Arduino 실행
+
+
+--- PAGE 25 ---
+Automation Lab.
+Arduino IDE
+◼Arduino IDE 설치
+25
+클릭
+개인 네트워크 체크
+
+
+--- PAGE 26 ---
+Automation Lab.
+Arduino IDE
+◼Arduino IDE 초기 화면
+26
+
+
+--- PAGE 27 ---
+Automation Lab.
+Python
+◼Python 설치
+27
+설치 할 버전
+선택하여 다운로드
+다운로드 페이지: 
+https://www.python.org/downloads/ 
+
+
+--- PAGE 28 ---
+Automation Lab.
+Python
+◼Python 설치
+28
+본 교육에서는 3.9.13 버전을 활용합니다.
+Download 클릭
+다운로드 페이지: 
+https://www.python.org/downloads/ 
+
+
+--- PAGE 29 ---
+Automation Lab.
+Python
+◼Python 설치
+29
+창 아래쪽 Files 확인
+
+
+--- PAGE 30 ---
+Automation Lab.
+Python
+◼Python 설치
+30
+본인PC 하드웨어 사양(64bit, 32bit) 선택
+하드웨어사양
+본 교육자료 첫 부분(page 5)에서 확인
+
+
+--- PAGE 31 ---
+Automation Lab.
+Python
+◼Python 설치
+31
+하나만 활성화 되어있는 경우
+아래 것만 체크
+클릭
+클릭
+체크박스 둘 다 활성화 되어 있는 경우
+둘 다 체크
+클릭
+
+
+--- PAGE 32 ---
+Automation Lab.
+Python
+◼Python 설치
+32
+설치 중 화면
+클릭
+
+
+--- PAGE 33 ---
+Automation Lab.
+Python
+◼Python 설치
+33
+Python 검색 후
+설치 완료되었는지 확인
+
+
+--- PAGE 34 ---
+Automation Lab.
+PyCharm
+◼PyCharm 설치
+34
+클릭
+다운로드 페이지:
+https://www.jetbrains.com/ko-
+kr/pycharm/download/#section=windows
+
+
+--- PAGE 35 ---
+Automation Lab.
+PyCharm
+◼PyCharm 설치
+35
+클릭
+
+
+--- PAGE 36 ---
+Automation Lab.
+PyCharm
+◼PyCharm 설치
+36
+클릭
+클릭
+
+
+--- PAGE 37 ---
+Automation Lab.
+PyCharm
+◼PyCharm 설치
+37
+클릭
+PyCharm 저장 경로 선택
+클릭
+체크박스 확인
+
+
+--- PAGE 38 ---
+Automation Lab.
+PyCharm
+◼PyCharm 설치
+38
+클릭
+클릭
+선택 시, PC 재부팅
+
+
+--- PAGE 39 ---
+Automation Lab.
+PyCharm
+◼Interpreter 설정
+39
+PyCharm 실행
+
+
+--- PAGE 40 ---
+Automation Lab.
+PyCharm
+◼Interpreter 설정
+40
+②클릭
+①선택
+①체크
+②클릭
+
+
+--- PAGE 41 ---
+Automation Lab.
+PyCharm
+◼Interpreter 설정
+41
+클릭
+
+
+--- PAGE 42 ---
+Automation Lab.
+PyCharm
+◼Interpreter 설정
+42
+클릭
+
+
+--- PAGE 43 ---
+Automation Lab.
+PyCharm
+◼Interpreter 설정
+43
+① 프로젝트 파일 폴더 위치 지정
+(초기값유지)
+②선택
+③Add Interpreter
+->Add Local Interpreter 클릭
+③-1 다음과같이뜨는경우… 클릭하여진행
+
+
+--- PAGE 44 ---
+Automation Lab.
+PyCharm
+◼Interpreter 설정
+44
+②Interpreter 선택
+①선택
+③클릭
+만일Interpreter 없으면,
+Python이 설치 안 된 것
+Python 재설치 필요
+
+
+--- PAGE 45 ---
+Automation Lab.
+PyCharm
+◼Interpreter 설정
+45
+다음과 같은 오류 발생 시
+2022.1.4 버전으로 재설치
+
+
+--- PAGE 46 ---
+Automation Lab.
+PyCharm
+◼Interpreter 설정
+46
+① interpreter 확인
+(Python 3.9)
+②클릭
+
+
+--- PAGE 47 ---
+Automation Lab.
+PyCharm
+◼Interpreter 설정
+47
+①Python 3.9 확인 
+②클릭
+
+
+--- PAGE 48 ---
+Automation Lab.
+PyCharm
+◼Interpreter 설정
+48
+'Hi, PyCharm'
+출력 시성공
+
+
+--- PAGE 49 ---
+Automation Lab.
+Library
+◼라이브러리 설치
+49
+화면 상단
+File - Settings 클릭
+
+
+--- PAGE 50 ---
+Automation Lab.
+Library
+◼라이브러리 설치
+50
+① Project: <프로젝트 이름>
+-> Python Interpreter 선택
+② '+’ 버튼 클릭
+
+
+--- PAGE 51 ---
+Automation Lab.
+Library
+◼LiDAR 라이브러리 설치
+51
+①
+②
+③
+① rplidar-roboticia 검색
+②rplidar-roboticia 선택
+③Install Package 클릭
+
+
+--- PAGE 52 ---
+Automation Lab.
+Library
+◼LiDAR 라이브러리 설치
+52
+설치 성공 메시지 확인
+
+
+--- PAGE 53 ---
+Automation Lab.
+Library
+◼Camera 라이브러리 설치
+53
+① opencv-python 검색
+②opencv-python 선택
+③Install Package 클릭
+③
+①
+②
+
+
+--- PAGE 54 ---
+Automation Lab.
+Library
+◼Camera 라이브러리 설치
+54
+설치 성공 메시지 확인
+
+
+--- PAGE 55 ---
+Automation Lab.
+Library
+◼시리얼통신 라이브러리 설치
+55
+① 
+② 
+③
+① pyserial 검색
+②pyserial 선택
+③Install Package 클릭
+
+
+--- PAGE 56 ---
+Automation Lab.
+Library
+◼시리얼통신 라이브러리 설치
+56
+설치 성공 메시지 확인
+
+
+--- PAGE 57 ---
+Automation Lab.
+Library
+◼Matplotlib 설치
+57
+①
+②
+③
+
+
+--- PAGE 58 ---
+Automation Lab.
+Exercise
+◼ 라이브러리 및 장치 설치 확인
+⚫새로운 프로젝트를 생성한 후, 기존의 ‘main.py’ 파일 제거
+⚫배포된 ‘Function_Library.py’ 파일과 ‘main.py’ 파일을 해당 프로젝
+트로 옮김
+58
+
+
+--- PAGE 59 ---
+Automation Lab.
+Exercise
+◼ 라이브러리 및 장치 설치 확인
+⚫‘main.py’ 파일의 init 함수의 parameter 값 변경
+
+Parm 1 : 아두이노 COM port 번호
+
+Pram 2 : LiDAR COM
+port 번호
+59
+장치 관리자 – LiDAR
+장치 관리자 – 아두이노
+
+
+--- PAGE 60 ---
+Automation Lab.
+Exercise
+60
+클릭
+◼ 라이브러리 및 장치 설치 확인
+⚫Run()
+
+
+--- PAGE 61 ---
+Automation Lab.
+Exercise
+◼라이브러리 및 장치 설치 확인
+61
+다음과 같은 문구 출력 시
+라이브러리 및 장치 올바르게 설치
+
+
+--- PAGE 62 ---
+Thank You!
+Automation Lab.

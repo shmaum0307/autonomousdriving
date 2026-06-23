@@ -1,0 +1,15 @@
+{
+  "ports": {
+    "arduino": "COM3",
+    "lidar": "COM4",
+    "baudrate": 9600
+  },
+  "camera": {
+    "index": 1,
+    "width": 640,
+    "height": 480,
+    "fps": 30,
+    "use_dshow": true,
+    "flip": false
+  }
+}
