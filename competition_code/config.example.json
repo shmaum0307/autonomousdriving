@@ -1,0 +1,72 @@
+{
+  "ports": {
+    "arduino": "COM7",
+    "lidar": "COM4",
+    "baudrate": 9600
+  },
+  "camera": {
+    "index": 0,
+    "width": 640,
+    "height": 480,
+    "fps": 30,
+    "use_dshow": true,
+    "flip": false
+  },
+  "drive": {
+    "base_speed": 92,
+    "slow_speed": 58,
+    "reverse_speed": 70,
+    "max_speed": 145,
+    "min_confidence_to_drive": 0.12,
+    "steering_gain": 82.0,
+    "differential_gain": 34.0,
+    "command_interval_ms": 80,
+    "no_lane_stop_after_s": 1.4,
+    "start_delay_s": 0.0
+  },
+  "lidar": {
+    "enabled": true,
+    "front_sector_deg": [335, 25],
+    "left_sector_deg": [260, 335],
+    "right_sector_deg": [25, 100],
+    "stop_distance_mm": 290,
+    "caution_distance_mm": 560,
+    "clear_distance_mm": 740,
+    "scan_buffer_size": 3000
+  },
+  "vision": {
+    "lane_roi_top": 0.46,
+    "lane_roi_bottom": 1.0,
+    "min_lane_pixels": 120,
+    "white_v_min": 145,
+    "white_s_max": 100,
+    "yellow_h_min": 15,
+    "yellow_h_max": 42,
+    "yellow_s_min": 80,
+    "traffic_min_area": 120,
+    "traffic_roi_top": 0.0,
+    "traffic_roi_bottom": 0.62,
+    "crosswalk_roi_top": 0.55,
+    "crosswalk_min_stripes": 3
+  },
+  "traffic_light": {
+    "stop_on_yellow": true,
+    "green_confirm_frames": 2,
+    "red_confirm_frames": 2,
+    "crosswalk_stop_hold_s": 0.7,
+    "launch_after_green_s": 0.15
+  },
+  "parking": {
+    "enabled": true,
+    "hold_s": 3.5,
+    "mirror_for_slot": true,
+    "steps": [
+      {"name": "align_forward", "left": 62, "right": 62, "steer": 0, "duration_s": 0.55},
+      {"name": "reverse_entry", "left": -70, "right": -70, "steer": -88, "duration_s": 1.25},
+      {"name": "reverse_straighten", "left": -55, "right": -55, "steer": 64, "duration_s": 0.72},
+      {"name": "hold_in_space", "left": 0, "right": 0, "steer": 0, "duration_s": 3.5},
+      {"name": "exit_forward", "left": 74, "right": 74, "steer": 72, "duration_s": 0.92},
+      {"name": "exit_straight", "left": 78, "right": 78, "steer": 0, "duration_s": 0.8}
+    ]
+  }
+}

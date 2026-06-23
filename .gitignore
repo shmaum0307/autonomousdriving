@@ -1,0 +1,15 @@
+*
+!/.gitignore
+!/README.md
+!/competition_code/
+!/competition_code/**
+
+.DS_Store
+**/.DS_Store
+**/__pycache__/
+*.py[cod]
+*.pyo
+
+.venv/
+venv/
+env/
