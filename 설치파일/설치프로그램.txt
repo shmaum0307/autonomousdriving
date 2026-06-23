@@ -1,0 +1,16 @@
+■ 교육영상을 따라 아래 링크에서 설치파일을 다운로드 받으세요.
+
+1. 라이다 드라이버 다운로드 링크:
+  ☞ https://github.com/Slamtec/rplidar_sdk/raw/master/tools/cp2102_driver/CP210x_Windows_Drivers.zip
+
+
+2. 아두이노 IDE 설치 (2.3.6 버전 설치할 것):
+  ☞ https://github.com/arduino/arduino-ide/releases
+
+
+3. 파이썬 다운로드 링크 (3.9.13 버전 설치할 것):
+  ☞ https://www.python.org/downloads/windows/
+
+
+4. 파이참 다운로드 링크 (2022.1.4 버전 설치할 것):
+  ☞ https://drive.google.com/file/d/1eA9zt3Gjwo73fW8Vuc6XnILAuS8H8b0j/view?usp=drive_link
